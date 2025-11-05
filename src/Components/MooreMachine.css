@@ -1,0 +1,387 @@
+.moore-machine-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.info-box {
+  background-color: #e8f4f8;
+  border-left: 4px solid #2196F3;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.info-box h3 {
+  margin-top: 0;
+  color: #1976D2;
+}
+
+.info-box p {
+  margin-bottom: 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+.machine-definition,
+.simulation-section {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.machine-definition h2,
+.simulation-section h2 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h3 {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+
+.items-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.item-chip {
+  display: inline-flex;
+  align-items: center;
+  background-color: #667eea;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+  gap: 8px;
+}
+
+.item-chip span {
+  font-size: 0.95em;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.remove-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.add-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.add-item input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+.add-item input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.add-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #45a049;
+}
+
+.section select {
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.section select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.transition-table,
+.output-table {
+  overflow-x: auto;
+}
+
+.transition-table table,
+.output-table table,
+.steps-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.transition-table th,
+.transition-table td,
+.output-table th,
+.output-table td,
+.steps-table th,
+.steps-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+.transition-table th,
+.output-table th,
+.steps-table th {
+  background-color: #667eea;
+  color: white;
+  font-weight: 600;
+}
+
+.state-cell {
+  font-weight: 600;
+  color: #667eea;
+  background-color: #f5f5f5;
+}
+
+.transition-table select,
+.output-table input {
+  padding: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 0.95em;
+  width: 100%;
+}
+
+.output-table input {
+  text-align: center;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.secondary-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 2px solid #ddd;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.secondary-btn:hover {
+  background-color: #e0e0e0;
+  border-color: #ccc;
+}
+
+.input-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.input-string {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 1.1em;
+  transition: border-color 0.3s;
+}
+
+.input-string:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.simulate-btn {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1em;
+  transition: background-color 0.3s;
+}
+
+.simulate-btn:hover {
+  background-color: #5568d3;
+}
+
+.reset-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1em;
+  transition: background-color 0.3s;
+}
+
+.reset-btn:hover {
+  background-color: #da190b;
+}
+
+.simulation-results {
+  margin-top: 30px;
+}
+
+.result-summary {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.result-summary h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.summary-item .label {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.summary-item .value {
+  font-size: 1.2em;
+  color: #667eea;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.steps-table {
+  overflow-x: auto;
+}
+
+.initial-step {
+  background-color: #fff9e6;
+}
+
+.input-cell {
+  font-weight: 600;
+  color: #4CAF50;
+}
+
+.output-cell {
+  font-weight: 600;
+  color: #FF9800;
+}
+
+.output-string-cell {
+  font-family: monospace;
+  font-size: 1.1em;
+  color: #333;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .machine-definition,
+  .simulation-section {
+    padding: 20px;
+  }
+
+  .app-header h1 {
+    font-size: 1.8em;
+  }
+
+  .subtitle {
+    font-size: 0.9em;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  .input-string {
+    width: 100%;
+  }
+
+  .simulate-btn,
+  .reset-btn {
+    width: 100%;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .secondary-btn {
+    width: 100%;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .transition-table table,
+  .steps-table table {
+    font-size: 0.85em;
+  }
+
+  .transition-table th,
+  .transition-table td,
+  .steps-table th,
+  .steps-table td {
+    padding: 8px 4px;
+  }
+}
